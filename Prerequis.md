@@ -1,4 +1,3 @@
-# Prérequis : 
 Vous avez la possibilité de suivre la vidéo pas à pas ci dessous pour préparer un environnement complet :
 * [[Tutoriel Video] Installer VS Code, .Net Core, C# Support, Premier projet](https://channel9.msdn.com/Blogs/dotnet/Get-started-VSCode-Csharp-NET-Core-Windows)
 
