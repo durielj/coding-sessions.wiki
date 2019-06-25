@@ -22,7 +22,3 @@ Commande Windows - Créer le projet C#
 Une fois fait, il ne reste plus qu'à ouvrir le projet en faisant 'clic droit' sur le dossier, puis "Ouvrir avec VS Code".
 
 Voilà, vous êtes prêts à commencer à coder :)
-
-*Important pour le jeu : *
-1. Fermer VS Code
-2. Télécharger le dossier [.VSCode]() et remplacer celui présent dans le dossier que vous avez créé. Cette opération vous permettra de fournir des données d'entrée au jeu depuis la console de debugging.
