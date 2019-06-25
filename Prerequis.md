@@ -5,7 +5,7 @@ Ou suivre les instructions ci-dessous qui décrivent ces mêmes étapes (avec le
 * Installer Visual Studio Code : https://code.visualstudio.com/ 
 * Installer le dotnet-core-SDK : 
     * [[Github] DotNet Core v3.0.1](https://dotnetcli.blob.core.windows.net/dotnet/Sdk/release/3.0.1xx/dotnet-sdk-latest-win-x64.exe)
-    * [[GitHub] DotNet Core - Accueil : si le lien au dessus ne fonctionne pas](https://github.com/dotnet/core-sdk)
+    * [[GitHub] DotNet Core - Accueil : si le lien direct ci-dessus ne fonctionne pas](https://github.com/dotnet/core-sdk)
 * Installer le support C# dans VS Code :
     * [[Docs] Extension VS Code pour C# Support ](https://code.visualstudio.com/Docs/languages/csharp)
 > L'installation se fait depuis VS Code en cherchant 'C#' dans la vue des extensions (Ctrl+Shift+X pour ouvrir la fenêtre depuis VS Code). Si vous ouvrez un projet C# sans cette extension installée, VS Code vous proposera de l'installer à l'ouverture du fichier C#.
