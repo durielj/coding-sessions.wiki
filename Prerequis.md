@@ -14,11 +14,15 @@ Ou suivre les instructions ci-dessous qui décrivent ces mêmes étapes (avec le
 Une fois l'environnement installé, il ne vous restera plus qu'à créer votre projet console C#: 
 
 * Créer un dossier dans votre explorateur de fichier (Win + E) pour le programme puis ouvrir un invite de commande (cmd) depuis ce dossier : Windows + R > cmd (entrée)
+
 Commande Windows - Ouvrir le dossier créé
+
 `cd <Chemin créé pour l'exercice>`
+
 Commande Windows - Créer le projet C#
-`dotnet new console -o HowMuch`
+
+`dotnet new console -o <Nom du projet>`
 
 Une fois fait, il ne reste plus qu'à ouvrir le projet en faisant 'clic droit' sur le dossier, puis "Ouvrir avec VS Code".
 
-Voilà, vous êtes prêts à commencer à coder :)
+Voilà, vous êtes prêts à coder :)
