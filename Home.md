@@ -1,4 +1,4 @@
-Welcome to the coding-sessions wiki!
+Bienvenue sur le Wiki des Coding Sessions : 
 
 Sommaire : 
 * [Prérequis](https://github.com/durielj/coding-sessions/wiki/Prerequis) : Installation VS Code et C#
