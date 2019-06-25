@@ -2,4 +2,4 @@ Welcome to the coding-sessions wiki!
 
 Sommaire : 
 * [Prérequis] (https://github.com/durielj/coding-sessions/wiki/Prerequis) : Installation VS Code et C#
-* [Jeu du Plus ou Moins](https://github.com/durielj/coding-sessions/wiki/Prerequis) : Instructions pour le jeu du plus ou moins
+* [Jeu du Plus ou Moins](https://github.com/durielj/coding-sessions/wiki/Jeu-du-Plus-ou-Moins) : Instructions pour le jeu du plus ou moins
